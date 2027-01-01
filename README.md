@@ -15,6 +15,8 @@ I have more than 25 years of experience in Java and enterprise backend developme
 
 [Keycloak Dev Stack](https://github.com/giantvoid/keycloak-dev-stack): a local Keycloak and PostgreSQL setup for development and testing. It starts with one command, loads realms, clients and users from a single configuration file, and includes a documentation site.
 
+[todomaps](https://todomaps.org): a full-stack web app for managing to-do lists as mind maps, built with Spring Boot and PostgreSQL. It works offline in the browser, supports syncing and read-only sharing, and offers an MCP server for AI assistants ([MCP documentation](https://todomaps.org/help)).
+
 ## Deutsch
 
 Freiberuflicher Senior-Entwickler und Software-Architekt aus Köln, mit über 25 Jahren Erfahrung in Java und Enterprise-Backend-Entwicklung. Arbeitsschwerpunkte sind SAP BTP, IT-Security und KI (LLM und RAG).
