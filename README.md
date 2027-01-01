@@ -15,7 +15,7 @@ I have more than 25 years of experience in Java and enterprise backend developme
 
 [Keycloak Dev Stack](https://github.com/giantvoid/keycloak-dev-stack): a local Keycloak and PostgreSQL setup for development and testing. It starts with one command, loads realms, clients and users from a single configuration file, and includes a documentation site.
 
-[todomaps](https://github.com/giantvoid/todomaps): a full-stack web app for managing to-do lists as mind maps, built with Spring Boot and PostgreSQL. It works offline in the browser, supports syncing and read-only sharing, and offers an MCP server for AI assistants ([MCP documentation](https://todomaps.org/help)).
+[todomaps](https://github.com/giantvoid/todomaps): a full-stack web app for managing to-do lists as mind maps, built with Spring Boot and PostgreSQL. It works offline in the browser, supports syncing and read-only sharing, and offers an MCP server for AI assistants ([MCP documentation](https://todomaps.org/help)). [Live App](https://todomaps.org/)
 
 ## Deutsch
 
